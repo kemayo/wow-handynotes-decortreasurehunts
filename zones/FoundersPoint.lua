@@ -21,7 +21,7 @@ ns.RegisterDecorHuntPoints(ns.FOUNDERSPOINT, {
     [42504470] = {quest=92983, loot={{245372, decor=true}}, note="Covered connection. Over the lilied waters. Search the banks below."}, -- Covered Wooden Table
     [42605380] = {quest=92984, loot={{245336, decor=true}}, note="Beneath gryphon wings. On the small aerie's low slopes. Find the broken tree."}, -- Sturdy Wooden Bed
     [45406440] = {quest=92972, loot={{246103, decor=true}}, note="Below autumn soil. Gargled seaweed and dead fish. Stone mouth drinks the sea."}, -- Small Wooden Nightstand
-    [46305800] = {quest=92973, loot={{246101, decor=true}}, note="Water flows below. While fresh cider flows above. Dig where the wheel churns."}, -- Small Wooden Stool
+    [46335797] = {quest=92973, loot={{246101, decor=true}}, note="Water flows below. While fresh cider flows above. Dig where the wheel churns."}, -- Small Wooden Stool
     [47706190] = {quest=92976, loot={{246243, decor=true}}, note="Awnings span river's flow. Gold to the west, darkness east. Look beneath stunted tree."}, -- Stormwind Beam Platform
     [49102710] = {quest=92991, loot={{246254, decor=true}}, note="Cool waters, unfed. Still against blue sky and green. Sheltered by the cliff."}, -- Bel'ameth Beam Platform
     [49704250] = {quest=92990, loot={{246258, decor=true}}, note="Lush trees grow skyward. A stream threads through leafy glades. Look where waters churn."}, -- Bel'ameth Round Platform
