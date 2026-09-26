@@ -35,3 +35,17 @@ ns.defaultsOverride = {
     show_on_minimap = true,
     upcoming = false,
 }
+
+ns.conditions.HousingInitiative = ns.conditions._Condition:extends{classname = "HousingInitiative", type="housinginitiative", KEYFIELDS = {"id"}}
+function ns.conditions.HousingInitiative:Label()
+    local info = C_NeighborhoodInitiative.GetNeighborhoodInitiativeInfo()
+    if info and info.initiativeID == self.id then
+        return info.title
+    end
+    return ('{%s:%d}'):format(self.type, self.id)
+end
+function ns.conditions.HousingInitiative:Matched()
+    local info = C_NeighborhoodInitiative.GetNeighborhoodInitiativeInfo()
+    if not info then return false end
+    return info.initiativeID == self.id
+end

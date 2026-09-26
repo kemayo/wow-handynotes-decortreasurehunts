@@ -24,7 +24,7 @@ ns.RegisterDecorHuntPoints(ns.RAZORWINDSHORES, {
     [51707270] = {quest=93137, loot={{245649, decor=true}}, note="Steam bursts toward the sky. Blue pools swirl with ancient heat. Look for the tether."}, -- Silvermoon Interior Doorway
     [52108180] = {quest=93106, loot={{247221, decor=true}}, note="Hot air fills the canvas. Where boardwalk crowns stoney arch. Look where the paths cross."}, -- Small Orgrimmar Chair
     [53408460] = {quest=93107, loot={{248246, decor=true}}, note="Salt and sky collide. Tower guards the fisher's catch. Dig at the front steps"}, -- Razorwind Storage Table
-    [53505000] = {quest=93073, loot={{236654, decor=true}}, note="Between mighty tusks. A doorway shimmers and hums. Look where the carts park."}, -- Orgrimmar Interior Doorway
+    [53735023] = {quest=93073, loot={{236654, decor=true}}, note="Between mighty tusks. A doorway shimmers and hums. Look where the carts park."}, -- Orgrimmar Interior Doorway
     [53808200] = {quest=93105, loot={{246883, decor=true}}, note="Sea's greatest hunter. Hanging in the salted air. Search below the deck."}, -- Crude Banded Crate
     [55505240] = {quest=93087, loot={{246260, decor=true}}, note="Below the towers. Townsfolk guarded from the spray. Dig in awning's shade."}, -- Orgrimmar Round Platform
     [55604990] = {quest=93074, loot={{236655, decor=true}}, note="Two towers stand guard. Worn bridge spans the falls below. Go smell some flowers."}, -- Orgrimmar Interior Wall
@@ -51,4 +51,72 @@ ns.RegisterDecorHuntPoints(ns.RAZORWINDSHORES, {
     [68905250] = {quest=93082, loot={{245533, decor=true}}, note="Cedar scents the air. Where kneaded muscles soak deep. Search between the tubs."}, -- Rugged Brazier
     [72005000] = {quest=93081, loot={{245532, decor=true}}, note="From sagging rope bridge. Torches mark a steep descent. Search the water's edge."}, -- Orgrimmar Chair
     [72104180] = {quest=93083, loot={{245545, decor=true}}, note="Platform high above. At the edge of sea and wood. Look where the lights sway."}, -- Orgrimmar Nightstand
+})
+
+-- Souvenir Seeker, Razorwind Shores
+ns.RegisterPoints(ns.RAZORWINDSHORES, {
+    [54185691] = {criteria=117974, note="In the sample decor"}, -- Secret Souvenir 1
+    [54805753] = {criteria=117975, note="In barrel"}, -- Secret Souvenir 2
+    [53285659] = {criteria=117976, note="In the house, behind crates"}, -- Secret Souvenir 3
+    [52685268] = {criteria=117977, note="Up the stairs, in the crevice"}, -- Secret Souvenir 4
+    [53904890] = {criteria=117978, note=""}, -- Secret Souvenir 5
+    [58504950] = {criteria=117979, note=""}, -- Secret Souvenir 6
+    [51505870] = {criteria=117980, note=""}, -- Secret Souvenir 7
+    [63574418] = {criteria=117981, note=""}, -- Secret Souvenir 8
+    [62505210] = {criteria=117982, note=""}, -- Secret Souvenir 9
+    [64405830] = {criteria=117983, note=""}, -- Secret Souvenir 10
+    [69007600] = {criteria=117984, note=""}, -- Secret Souvenir 11
+    [62209030] = {criteria=117985, note=""}, -- Secret Souvenir 12
+    [61508980] = {criteria=117986, note=""}, -- Secret Souvenir 13
+    [54408150] = {criteria=117987, note=""}, -- Secret Souvenir 14
+    [52007240] = {criteria=117988, note=""}, -- Secret Souvenir 15
+    [51106960] = {criteria=117989, note=""}, -- Secret Souvenir 16
+    [52606430] = {criteria=117990, note=""}, -- Secret Souvenir 17
+    [44605440] = {criteria=117991, note=""}, -- Secret Souvenir 18
+    [43705060] = {criteria=117992, note=""}, -- Secret Souvenir 19
+    [39305780] = {criteria=117993, note=""}, -- Secret Souvenir 20
+    [41606690] = {criteria=117994, note=""}, -- Secret Souvenir 21
+    [42707000] = {criteria=117995, note=""}, -- Secret Souvenir 22
+    [44906610] = {criteria=117996, note=""}, -- Secret Souvenir 23
+    [46707530] = {criteria=117997, note=""}, -- Secret Souvenir 24
+    [40807870] = {criteria=117998, note=""}, -- Secret Souvenir 25
+    [38708020] = {criteria=117999, note=""}, -- Secret Souvenir 26
+    [44008740] = {criteria=118000, note=""}, -- Secret Souvenir 27
+    [51108990] = {criteria=118001, note=""}, -- Secret Souvenir 28
+    [64006950] = {criteria=118002, note=""}, -- Secret Souvenir 29
+    [62006320] = {criteria=118003, note=""}, -- Secret Souvenir 30
+    [59706470] = {criteria=118004, note=""}, -- Secret Souvenir 31
+    [58006380] = {criteria=118005, note=""}, -- Secret Souvenir 32
+    [57906970] = {criteria=118006, note=""}, -- Secret Souvenir 33
+    [50506260] = {criteria=118007, note=""}, -- Secret Souvenir 34
+    [51006510] = {criteria=118008, note=""}, -- Secret Souvenir 35
+    [47606210] = {criteria=118009, note=""}, -- Secret Souvenir 36
+    [48406170] = {criteria=118010, note=""}, -- Secret Souvenir 37
+    [48205850] = {criteria=118011, note=""}, -- Secret Souvenir 38
+    [48705410] = {criteria=118012, note=""}, -- Secret Souvenir 39
+    [55905050] = {criteria=118013, note=""}, -- Secret Souvenir 40
+    [56404840] = {criteria=118014, note=""}, -- Secret Souvenir 41
+    [55506070] = {criteria=118015, note=""}, -- Secret Souvenir 42
+    [57205810] = {criteria=118016, note=""}, -- Secret Souvenir 43
+    [79914050] = {criteria=118017, note=""}, -- Secret Souvenir 44
+    [41872446] = {criteria=118018, note=""}, -- Secret Souvenir 45
+    [22904250] = {criteria=118019, note=""}, -- Secret Souvenir 46
+    [75708880] = {criteria=118020, note=""}, -- Secret Souvenir 47
+    [58805540] = {criteria=118021, note=""}, -- Secret Souvenir 48
+    [51485401] = {criteria=118022, note="Behind a boulder"}, -- Secret Souvenir 49
+    [53535446] = {criteria=118023, note="In the pet shop"}, -- Secret Souvenir 50
+    [59005600] = {criteria=118024, note=""}, -- Secret Souvenir 51
+    [47205970] = {criteria=118025, note=""}, -- Secret Souvenir 52
+    [63707140] = {criteria=118026, note=""}, -- Secret Souvenir 53
+    [59905440] = {criteria=118027, note=""}, -- Secret Souvenir 54
+    [52607310] = {criteria=118028, note=""}, -- Secret Souvenir 55
+    [55206180] = {criteria=118029, note=""}, -- Secret Souvenir 56
+    [39107380] = {criteria=118030, note=""}, -- Secret Souvenir 57
+    [75304840] = {criteria=118031, note=""}, -- Secret Souvenir 58
+    [26343351] = {criteria=118032, note=""}, -- Secret Souvenir 59
+    [56009500] = {criteria=118033, note=""}, -- Secret Souvenir 60
+}, {
+    achievement=63441,
+    atlas="XMarksTheSpot",
+    requires=ns.conditions.HousingInitiative(24), -- Vacation Season
 })

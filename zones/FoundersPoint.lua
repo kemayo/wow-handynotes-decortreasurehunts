@@ -37,7 +37,7 @@ ns.RegisterDecorHuntPoints(ns.FOUNDERSPOINT, {
     [56602750] = {quest=93003, loot={{257690, decor=true}}, note="Arcane power thrums. Journey home with a mere step. Dig beside the roost."}, -- Elegant Padded Chaise
     [56805230] = {quest=93001, loot={{244782, decor=true}}, note="Cart lost in the dark. Growth consumes all that remains. Search beside the road."}, -- Elven Floral Window
     [57303920] = {quest=93007, loot={{253181, decor=true}}, note="Azure and gold sway. While beneath pretenders play. Investigate stage left."}, -- Gemmed Elven Chest
-    [57704200] = {quest=93002, loot={{253490, decor=true}}, note="Where roses are red. The perfect venue awaits. Throw some rice, then dig."}, -- Elegant Elven Desk
+    [57814204] = {quest=93002, loot={{253490, decor=true}}, note="Where roses are red. The perfect venue awaits. Throw some rice, then dig."}, -- Elegant Elven Desk
     [58103010] = {quest=92961, loot={{245384, decor=true}}, note="Sentinel of stone. First to greet each new neighbor. Seek out the deep shade."}, -- Sturdy Wooden Shelf
     [58306500] = {quest=92967, loot={{236678, decor=true}}, note="Names worn down by time. Stone weeps where the water sings. Drop a coin, then dig."}, -- Stormwind Interior Doorway
     [59004570] = {quest=93000, loot={{241618, decor=true}}, note="Near the twilit wood. Falls give a cave's mouth its roar. Look beneath the torch."}, -- Elegant Padded Footstool
@@ -51,4 +51,75 @@ ns.RegisterDecorHuntPoints(ns.FOUNDERSPOINT, {
     [64805090] = {quest=92964, loot={{245376, decor=true}}, note="Stone eye scans the shade. Forest breathes beneath its gaze. Look to the lone pine."}, -- Tall Sturdy Wooden Bookcase
     [66905700] = {quest=92966, loot={{236676, decor=true}}, note="Fireflies glow and flit. Falls feed the whispering wood. The drowned cave awaits."}, -- Stormwind Interior Narrow Wall
     [69202670] = {quest=92962, loot={{245355, decor=true}}, note="Clouds bow to the stone. Heights where gryphons dare not fly. Above all, it waits."}, -- Sturdy Wooden Interior Door
+})
+
+-- Souvenir Seeker, Founder's Point
+ns.RegisterPoints(ns.FOUNDERSPOINT, {
+    [52733871] = {criteria=118034, note="Under the stairs"}, -- Secret Souvenir 1
+    [53234019] = {criteria=118035, note="In a barrel behind the neighborhood steward"}, -- Secret Souvenir 2
+    [53794169] = {criteria=118036, note="Inside pet carrier behind {npc:267795:Perry Winkles}"}, -- Secret Souvenir 3
+    [56004108] = {criteria=118037, note="In a wagon behind boxes"}, -- Secret Souvenir 4
+    [57254528] = {criteria=118038, note="In a hole beside the tree"}, -- Secret Souvenir 5
+    [52073281] = {criteria=118039, note="Under pier"}, -- Secret Souvenir 6
+    [57972688] = {criteria=118040, note="Behind the wall"}, -- Secret Souvenir 7
+    [54482731] = {criteria=118041, note="Under base of fallen tree"}, -- Secret Souvenir 8
+    [49182706] = {criteria=118042, note="Inside the fallen tree"}, -- Secret Souvenir 9
+    [59284487] = {criteria=118043, note="In cave, under the roots"}, -- Secret Souvenir 10
+    [64323651] = {criteria=118044, note="In waterfall rapids"}, -- Secret Souvenir 11
+    [63614161] = {criteria=118045, note="Hidden in the haystack"}, -- Secret Souvenir 12
+    [64385112] = {criteria=118046, note="Top of the tower"}, -- Secret Souvenir 13
+    [67295775] = {criteria=118047, note="In underwater cave", path=64875749}, -- Secret Souvenir 14
+    [59926245] = {criteria=118048, note="By fallen tree"}, -- Secret Souvenir 15
+    [55925705] = {criteria=118049, note="In the well"}, -- Secret Souvenir 16
+    [58316518] = {criteria=118050, note="Inside the broken fountain"}, -- Secret Souvenir 17
+    [54156468] = {criteria=118051, note="On the swing"}, -- Secret Souvenir 18
+    [47825541] = {criteria=118052, note="Floating below the waterfall"}, -- Secret Souvenir 19
+    [47276180] = {criteria=118053, note="Floating by the bridge"}, -- Secret Souvenir 20
+    [46655890] = {criteria=118054, note="On the side of the water wheel support"}, -- Secret Souvenir 21
+    [39525994] = {criteria=118055, note="In the cellar on a wheelbarrow"}, -- Secret Souvenir 22
+    [37946407] = {criteria=118056, note="In a leaf pile"}, -- Secret Souvenir 23
+    [34687220] = {criteria=118057, note="Under the lighthouse roof on top of the light"}, -- Secret Souvenir 24
+    [37715712] = {criteria=118058, note="In the tub"}, -- Secret Souvenir 25
+    [42094299] = {criteria=118059, note="Kill {npc:270647:Balloon} inside the toy shop"}, -- Secret Souvenir 26
+    [44352946] = {criteria=118060, note="Under a grape vine"}, -- Secret Souvenir 27
+    [39193009] = {criteria=118061, note="On the stall"}, -- Secret Souvenir 28
+    [40512554] = {criteria=118062, note="In the cellar, behind barrels on the top shelf"}, -- Secret Souvenir 29
+    [41992983] = {criteria=118063, note="Under the deck"}, -- Secret Souvenir 30
+    [32173871] = {criteria=118064, note="Buried in the grass"}, -- Secret Souvenir 31
+    [28304735] = {criteria=118065, note="Floating by the pier"}, -- Secret Souvenir 32
+    [37044528] = {criteria=118066, note="On ledge"}, -- Secret Souvenir 33
+    [35674951] = {criteria=118067, note="On ledge in the bushes"}, -- Secret Souvenir 34
+    [34506057] = {criteria=118068, note="In a barrel"}, -- Secret Souvenir 35
+    [32827092] = {criteria=118069, note="On ledge under the lighthouse"}, -- Secret Souvenir 36
+    [45286427] = {criteria=118070, note="In cave, behind roots"}, -- Secret Souvenir 37
+    [49187168] = {criteria=118071, note="On the prow of the shipwreck"}, -- Secret Souvenir 38
+    [55407499] = {criteria=118072, note="Under bones"}, -- Secret Souvenir 39
+    [62078127] = {criteria=118073, note="Atop the mast of the shipwreck"}, -- Secret Souvenir 40
+    [75208348] = {criteria=118074, note="On a rock"}, -- Secret Souvenir 41
+    [61366617] = {criteria=118075, note="In the fallen tree"}, -- Secret Souvenir 42
+    [59605064] = {criteria=118076, note="Inside the house, top shelf of a cabinet"}, -- Secret Souvenir 43
+    [56702083] = {criteria=118077, note="On stump"}, -- Secret Souvenir 44
+    [44741721] = {criteria=118078, note="Under a small tree"}, -- Secret Souvenir 45
+    [31650823] = {criteria=118079, note="Just under the water"}, -- Secret Souvenir 46
+    [07393764] = {criteria=118080, note="Between some rocks"}, -- Secret Souvenir 47
+    [43385540] = {criteria=118081, note="Underwater"}, -- Secret Souvenir 48
+    [72813528] = {criteria=118082, note="Between rocks"}, -- Secret Souvenir 49
+    [57103880] = {criteria=118083, note="On stage between the scenery"}, -- Secret Souvenir 50
+    [55644968] = {criteria=118084, note="Floating down the river, continues floating along entire river"}, -- Secret Souvenir 51
+    [39073134] = {criteria=118085, note="Use a suitably growth/water-themed AoE spell on the {npc:272966:Suspiciously Dry Soil}. You may need to switch characters. Known to work is:\n{a:*}{spell:81262:Efflorescence}\n{a:*}{spell:444995:Surging Totem}\n{a:*}{spell:355936:Dream Breath}\n{a:*}{spell:73920:Healing Rain}\n{a:*}{spell:190356:Blizzard}\n{a:*}{spell:84714:Frozen Orb}"}, -- Secret Souvenir 52
+    [64995624] = {criteria=118087, additional={48965727}, note="Carried by a turtle; multiple locations"}, -- Secret Souvenir 54
+    [36774681] = {criteria=118088, note="Do {spell:1298312:Relaxing} activities until this appears (this will take 10-20 minutes)"}, -- Secret Souvenir 55
+    [45203565] = {criteria=118089, note="On the {npc:270577:Seeker's Kite} flying around the zone; bump into it to make it land"}, -- Secret Souvenir 56
+    [62098214] = {criteria=118090, note="Under the bar"}, -- Secret Souvenir 57
+    [77515400] = {criteria=118091, note="Use {item:276747:Scroll of the Salty Souvenir East}, bought from {npc:268110:Rada} in town"}, -- Secret Souvenir 58
+    [19304260] = {criteria=118092, note="Use {item:276748:Scroll of the Salty Souvenir West}, bought from {npc:268110:Rada} in town"}, -- Secret Souvenir 59
+    [55718518] = {criteria=118093, note="Use {item:276749:Scroll of the Salty Souvenir South}, bought from {npc:268110:Rada} in town"}, -- Secret Souvenir 60
+
+    [53913331] = {criteria=118086, note="On a public carriage",
+        routes={{52693705, 52783636, 52783603, 52663537, 52693438, 52763404, 52863375, 53493257, 53703253, 53843279, 53913319, 54073338, 54293352, 54743358, 54923377, 55143387, 55323402, 55513420, 56343473, 56543470, 56733482, 57113522, 57503545, 57903573, 58703617, 58873635, 58973662, 59063694, 59203720, 59373744, 59573759, 59793769, 60013774, 60223768, 60423753, 60783712, 61003695, 61473694, 61683697, 61903705, 62113716, 62873786, 64053939, 64183966, 64283995, 64424059, 64444096, 64534122, 64714142, 64864165, 64964194, 65014226, 65044261, 64974396, 64914425, 64784454, 64624471, 63294597, 62814663, 62694692, 62604721, 62544752, 62524784, 62684975, 62665009, 62505105, 62385132, 62225158, 62045178, 61835186, 61615187, 61405180, 60595122, 60395115, 59705103, 59465103, 58595132, 58405147, 57515252, 57335270, 57265298, 57285536, 57225564, 57065589, 56865604, 56725627, 56635655, 56595690, 56605827, 56545854, 56535886, 56605918, 56635950, 56535976, 56345994, 56135994, 55895991, 55655989, 55435993, 55215999, 54996009, 54786022, 54176072, 53996093, 53686139, 53016279, 52866304, 52696321, 52486328, 52256330, 52056321, 51876299, 51676282, 51446273, 51226269, 50986269, 50766274, 50546283, 50346299, 50176324, 49996342, 49786347, 49606333, 49086267, 48856257, 48626252, 48436240, 48286218, 48156188, 47986166, 47766152, 47556143, 47346142, 47106145, 46196145, 45946138, 45726128, 45326102, 45196073, 45316004, 45295908, 45365882, 45295846, 45285815, 45625582, 45755556, 47755285, 47865255, 47965184, 48025155, 48265144, 48745154, 48975153, 49185147, 49395135, 49605119, 49795099, 49965077, 50115052, 50235023, 50494894, 50624865, 50784844, 51674733, 51824707, 51934679, 52074653, 52264634, 52674605, 52874598, 53064582, 54634382, 54794362, 54924336, 55084272, 54884210, 54844179, 55074047, 55054014, 54963982, 54843954, 54673929, 54483908, 54283891, 54053884, 53393875, 53173868, 53003848, 52783790, 52643766, 52783630, 52773597, 52653532, 52703434, 52783399, 52883370, 53523251, 53733257, 53853286, 53903313}},
+    }, -- Secret Souvenir 53
+}, {
+    achievement=63605,
+    atlas="XMarksTheSpot",
+    requires=ns.conditions.HousingInitiative(24), -- Vacation Season
 })
