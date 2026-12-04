@@ -29,7 +29,7 @@ ns.RegisterDecorHuntPoints(ns.FOUNDERSPOINT, {
     [52442880] = {quest=93008, loot={{235994, decor=true}}, note="Six sides, but no walls. Afloat above chill waters. Secrets wait below."}, -- Ornate Stonework Fireplace
     [52806680] = {quest=92968, loot={{236677, decor=true}}, note="Trellis frames the torch. A seat above misty shores. Seek the ledge below."}, -- Stormwind Interior Wall
     [53603970] = {quest=93006, loot={{253479, decor=true}}, note="Earth, fire, smoke, and steam. Blade or plow, the shaper's choice. Look where metals bend."}, -- Small Elegant Padded Chair
-    [53604190] = {quest=93009, loot={{246255, decor=true}}, note="Seek the smallest house. Where pawsteps mark the sand. Now dig where dogs lie."}, -- Bel'ameth Large Platform
+    [53604195] = {quest=93009, loot={{246255, decor=true}}, note="Seek the smallest house. Where pawsteps mark the sand. Now dig where dogs lie."}, -- Bel'ameth Large Platform
     [54207360] = {quest=92978, loot={{243334, decor=true}}, note="A weary roof sighs. Ships rot just beyond the reach. Look beneath the bow."}, -- Reinforced Wooden Chest
     [54905060] = {quest=92974, loot={{246246, decor=true}}, note="Aboveground tunnel. Lights mark where life's blood once flowed. Look atop the falls."}, -- Stormwind Large Platform
     [55004000] = {quest=93004, loot={{244780, decor=true}}, note="Where trees have no roots. A gate has no door or hinge. Will call for treasure."}, -- Circular Elven Table
